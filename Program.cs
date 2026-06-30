@@ -1,6 +1,7 @@
-﻿System.Console.WriteLine("hello");
+System.Console.WriteLine("hello everyone");
 
 void greetWhite()
 {
     Console.WriteLine("hello white");
 }
+
